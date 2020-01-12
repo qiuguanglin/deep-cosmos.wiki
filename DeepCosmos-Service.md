@@ -2,7 +2,7 @@
 deep-cosmos-service, the backend of the project
 
 ## Frameworks Used
-Node, Express
+Express
 
 ## Modules
 User, Search, Promotion, Data

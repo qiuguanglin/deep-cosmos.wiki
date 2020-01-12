@@ -2,8 +2,8 @@
 deep-cosmos, is the front-end of the project.
 
 ## Frameworks Used
-DeepCosmos is the Front-end page, constructed with React. 
-Webpack is used for easier testing and building.
+React builds front-end page 
+Webpack is used for easier testing and building
 
 ## Modules Divided By Functions
 User Login, User Registering, Search, Search Results, Promotions(On-sale information), International Languages

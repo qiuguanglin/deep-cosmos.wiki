@@ -8,4 +8,4 @@ Node, Express
 User, Search, Promotion, Data
 
 ## Design Diagram
-![](https://github.com/qiuguanglin/company-cv/raw/master/backend-full-pic)
+![](https://github.com/qiuguanglin/company-cv/blob/master/backend-full-pic.png)

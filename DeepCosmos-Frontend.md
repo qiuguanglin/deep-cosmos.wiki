@@ -12,6 +12,4 @@ User Login, User Registering, Search, Search Results, Promotions(On-sale informa
 Use Axios for requesting via RESTful end points provided by backend
 
 ## Design Diagram as below
-
-![](https://github.com/qiuguanglin/company-cv/blob/master/full-pic.png)
-
+![](https://github.com/qiuguanglin/company-cv/blob/master/ful-big-size.png)

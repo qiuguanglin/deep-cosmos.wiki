@@ -9,3 +9,8 @@ So the website is for the purpose of providing entry for searching routes about 
 1. deep-cosmos, is the front-end, constructed using React, Webpack helps it easier for developments and packing
 2. deep-cosmos-sevice, is the backend, constructed using Node and Express
 3. deep-cosmos-shell, is a HTTP server for hosting the page, constructed using Node and Express
+
+## Persist Layer
+1. Redis, is for storing the Session Token after user has logged in
+2. SQLite, is for storing user information such name and password
+3. JSON, is for static data such as Graph(for route search) configuration

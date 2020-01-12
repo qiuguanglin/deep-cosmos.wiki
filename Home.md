@@ -14,3 +14,11 @@ So the website is for the purpose of providing entry for searching routes about 
 1. Redis, is for storing the Session Token after user has logged in
 2. SQLite, is for storing user information such name and password
 3. JSON, is for static data such as Graph(for route search) configuration
+
+## Routs And Public Transportations
+Now let's begin to assume that we are in the future of 22nd century.
+There are 9 planets(stars) in our solar system, the costs of commuting between them as graph below:
+![](https://github.com/qiuguanglin/company-cv/blob/master/planet-routes.png)
+
+The public transportations is as the graph below:
+![](https://github.com/qiuguanglin/company-cv/blob/master/flights.png)

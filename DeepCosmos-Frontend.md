@@ -13,6 +13,6 @@ Use Axios for requesting via RESTful end points provided by backend
 
 ## Design Diagram as below
 
-
+![](https://github.com/qiuguanglin/company-cv/blob/qiuguanglin-patch-1/login-register.png)
 
 

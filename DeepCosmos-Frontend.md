@@ -1,12 +1,12 @@
 ## Project Name
-deep-cosmos, is the front-end of the project.
+deep-cosmos, is the front-end of the project
 
 ## Frameworks Used
-React builds front-end page 
+React builds front-end page,
 Webpack is used for easier testing and building
 
 ## Modules Divided By Functions
-User Login, User Registering, Search, Search Results, Promotions(On-sale information), International Languages
+User Login, User Registering, Search, Search Results, Promotions(On-sale information), International Languages Switching
 
 ## Communication With Backend
 Use Axios for requesting via RESTful end points provided by backend

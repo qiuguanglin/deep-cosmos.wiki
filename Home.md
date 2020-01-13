@@ -3,12 +3,15 @@ Imagine you're in the 22nd century, where humans are able to utilize the public 
 
 Like what we're doing today using Apps/Websites to check the routes and buy tickets for train, bus, plane, ferry etc, in the 22nd century you are doing the similar things, only out from the earth.
 
-So the website is for the purpose of providing entry for searching routes about taking spaceships to any of the routes that then take you to the destination. Also the "imaginary" company leaks promotions or what you call the "on-sale" goods in which the viewers can buy cheap tickets or plans.
+So the website is to provide tools for searching routes to any of the planets by space shuttles. Also the "imaginary" company has promotions or what you call the "on-sale" plans in which the customers can buy tickets or plans in an inexpensive price.
 
 ##  Three Projects Are Included
 1. deep-cosmos, is the front-end, constructed using React, Webpack helps it easier for developments and packing
 2. deep-cosmos-sevice, is the backend, constructed using Node and Express
 3. deep-cosmos-shell, is a HTTP server for hosting the page, constructed using Node and Express
+
+## Backend And Frontend
+Use RESTFul APIs, cross-domain preset on Server side.
 
 ## Persist Layer
 1. Redis, is for storing the Session Token after user has logged in

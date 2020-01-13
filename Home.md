@@ -11,7 +11,7 @@ So the website is to provide tools for searching routes to any of the planets by
 3. deep-cosmos-shell, is a HTTP server for hosting the page, constructed using Node and Express
 
 ## Backend And Frontend
-Use RESTFul APIs, cross-domain preset on Server side.
+Use RESTFul APIs, cross-domain rules preset on Server side.
 
 ## Persist Layer
 1. Redis, is for storing the Session Token after user has logged in

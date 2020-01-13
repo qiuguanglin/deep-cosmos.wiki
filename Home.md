@@ -20,5 +20,15 @@ Now let's begin to assume that we are in the future of 22nd century.
 There are 9 planets(stars) in our solar system, the costs of commuting between them as graph below:
 ![](https://github.com/qiuguanglin/company-cv/blob/master/planet-routes.png)
 
+For example, if I would like to travel from the Earth to Mars, the search result gives me the plan is: 
+Earth -> Venus -> Mars, which is the shortest route.
+
 The public transportations is as the graph below:
 ![](https://github.com/qiuguanglin/company-cv/blob/master/flights.png)
+
+Same concept, if I want to travel from Earth to Neptune, the search engine gives me the plan as:
+Earth -> Venus -> Mars by A(the Phoenix is the name of the shuttle in this fiction story)
+And then make the transfer of C to Mimas as:
+Mars -> Jupiter -> Saturn -> Mimas
+And then again transfer from Mimas to our destination on D:
+Mimas -> Neptune

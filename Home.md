@@ -3,7 +3,7 @@ Imagine you're in the 22nd century, where humans are able to utilize the public 
 
 Like what we're doing today using Apps/Websites to check the routes and buy tickets for train, bus, plane, ferry etc, in the 22nd century you are doing the similar things, only out from the earth.
 
-So the website is to provide tools for searching routes to any of the planets by space shuttles. Also the "imaginary" company has promotions or what you call the "on-sale" plans in which the customers can buy tickets or plans in an inexpensive price.
+So the website is to provide tools for searching routes to any of the planets by space shuttles. Also the "imaginary" company has promotions or what you call the "on-sale" products in which the customers can buy tickets or plans in an inexpensive price.
 
 ##  Three Projects Are Included
 1. deep-cosmos, is the front-end, constructed using React, Webpack helps it easier for developments and packing

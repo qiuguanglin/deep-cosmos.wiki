@@ -15,7 +15,7 @@ Use RESTFul APIs, cross-domain rules preset on Server side.
 
 ## Persist Layer
 1. Redis, is for storing the Session Token after user has logged in
-2. SQLite, is for storing user information such name and password
+2. SQLite, is for storing user information such as name and password
 3. JSON, is for static data such as Graph(for route search) configuration
 
 ## Routs And Public Transportations

@@ -20,7 +20,7 @@ Use RESTFul APIs, cross-domain rules preset on Server side.
 
 ## Routs And Public Transportations
 Now let's begin to assume that we are in the future of 22nd century.
-There are 9 planets(stars) in our solar system, the costs of commuting between them as graph below:
+There are 9 planets(and their orbiting stars) in our solar system, the costs of commuting between them as graph below:
 ![](https://github.com/qiuguanglin/company-cv/blob/master/planet-routes.png)
 
 ### For example, if I would like to travel from the Earth to Mars, the search result gives me the shortest plan as: 

@@ -31,7 +31,7 @@ The public transportations is as the graph below:
 
 ### Same concept, if I want to travel from Earth to Neptune, the search engine gives me the plan as:
 **Earth -> Venus -> Mars by A**
-And then make the transfer of C to Mimas as:
+, and then make the transfer of C to Mimas as:
 **Mars -> Jupiter -> Saturn -> Mimas**
-And then again transfer from Mimas to our destination on D:
+ ,and then again transfer from Mimas to our destination on D:
 **Mimas -> Neptune**

@@ -1,5 +1,5 @@
 ## Introduction Of The Project
-Imagine you're in the 22nd century, where humans are able to utilize the public transportation tools to the universe, conducting out-of-space traveling on the planets in the solar system.
+Imagine you're in the 22nd century, where humans are able to utilize the public transportation tools to the universe, conducting out-of-space traveling on the planets in the solar system. The website is currently hosted on my cloud at http://120.77.17.197
 
 Like what we're doing today using Apps/Websites to check the routes and buy tickets for train, bus, plane, ferry etc, in the 22nd century you are doing the similar things, only out from the earth.
 

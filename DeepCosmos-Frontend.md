@@ -1,5 +1,5 @@
 ## Project Name
-deep-cosmos, is the front-end of the project
+deep-cosmos, is the front-end of the project. repo: https://github.com/qiuguanglin/deep-cosmos
 
 ## Frameworks Used
 React builds front-end page,
